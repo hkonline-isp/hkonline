@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "989976479365",
+    "project_id": "hk-online-isp",
+    "storage_bucket": "hk-online-isp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:989976479365:android:85867e76c501c96fbd8bec",
+        "android_client_info": {
+          "package_name": "com.example.hk_online"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvNYuGSKTczDOVNtkF4OF_o06mo-l_sCE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:989976479365:android:eaf6b76f91c3438abd8bec",
+        "android_client_info": {
+          "package_name": "com.hkonline.hk_online"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvNYuGSKTczDOVNtkF4OF_o06mo-l_sCE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

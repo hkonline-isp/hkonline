@@ -1,0 +1,37 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "hk-online-isp",
+          "appId": "1:989976479365:android:eaf6b76f91c3438abd8bec",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "hk-online-isp",
+          "configurations": {
+            "android": "1:989976479365:android:eaf6b76f91c3438abd8bec",
+            "ios": "1:989976479365:ios:4a17b8174803a8adbd8bec",
+            "web": "1:989976479365:web:e7a697957bd7c1d7bd8bec"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
